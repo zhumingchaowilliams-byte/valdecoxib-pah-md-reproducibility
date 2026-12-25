@@ -1,0 +1,11 @@
+&general
+  sys_name="Val_PTGS2_r1",
+  startframe=51, endframe=101, interval=1,
+  temperature=310.0, verbose=1,
+/
+&gb
+  igb=5, saltcon=0.150,
+/
+&pb
+  istrng=0.150, fillratio=4.0,
+/

@@ -1,0 +1,15 @@
+python3: can't open file '/home/user/ntmd_runs/A案_MD_batch1/val_ca12/r2/ana/../../scripts/make_lig_ndx.py': [Errno 2] No such file or directory
+cat: lg.ndx: No such file or directory
+scripts/ana_gate.sh: line 29: syntax error near unexpected token `&'
+scripts/ana_gate.sh: line 29: `&1'
+COX: 23 个重原子 -> lg.ndx
+val_ca2 r1 分析完成
+   260735 bb.xvg
+   481028 dist.xvg
+   260717 lig.xvg
+COX: 23 个重原子 -> lg.ndx
+val_ca2 r2 分析完成
+   260719 bb.xvg
+   481013 dist.xvg
+   260730 lig.xvg
+全部完成

@@ -1,0 +1,19 @@
+===== 0. 清理旧结果 =====
+===== 1. 原始位姿 =====
+拓扑已截回溶剂化前
+===== 2. 建盒 + 溶剂化 + 离子 =====
+PROTEIN_ZN 1
+ETO 1
+SOL         11891
+NA               43
+CL               37
+===== 3. 能量最小化 =====
+Potential Energy  = -6.2128200e+05
+Maximum force     =  8.6412799e+02 on atom 2049
+===== 4. 索引 =====
+python3: can't open file '/home/user/ntmd_runs/A案_MD_batch1/eto_ca12_wall/../scripts/make_index.py': [Errno 2] No such file or directory
+===== 5. nvt =====
+nvt exit=1
+===== 6. npt =====
+npt exit=1
+重建完成

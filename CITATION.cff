@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or parameter archive, please cite it using the metadata below."
+title: "Multi-omics integration, single-cell virtual knockout, and zinc-parameterized molecular dynamics define the target-availability boundaries of plateau-water valdecoxib in hypoxic pulmonary vascular remodeling"
+type: software
+version: 1.0.0
+date-released: 2026-12-25
+license: MIT
+authors:
+  - family-names: Xu
+    given-names: Jue
+    affiliation: "College of Food Science and Engineering, Northwest A&F University, Yangling 712100, Shaanxi, China"
+  - family-names: Zhu
+    given-names: Mingchao
+    affiliation: "School of Engineering, Xizang Minzu University, Xianyang 712082, Shaanxi, China"
+    email: mczhu@xzmu.edu.cn
+keywords:
+  - valdecoxib
+  - carbonic anhydrase
+  - pulmonary arterial hypertension
+  - Tibetan Plateau
+  - single-cell virtual knockout
+  - scTenifoldKnk
+  - molecular dynamics
+  - MM-PBSA

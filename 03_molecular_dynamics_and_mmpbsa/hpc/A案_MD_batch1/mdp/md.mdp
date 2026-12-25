@@ -1,0 +1,42 @@
+; md.mdp —— 100 ns 生产段，位置限制全部释放
+integrator        = md
+dt                = 0.002
+nsteps            = 50000000
+continuation      = yes
+gen-vel           = no
+
+nstxout           = 0
+nstvout           = 0
+nstfout           = 0
+nstxout-compressed = 5000            ; 10 ps 一帧，100 ns 共 10000 帧
+nstenergy         = 5000
+nstlog            = 50000
+nstcalcenergy     = 100
+nstcomm           = 100
+
+constraints         = h-bonds
+constraint-algorithm = lincs
+lincs-iter        = 1
+lincs-order       = 4
+
+cutoff-scheme     = Verlet
+nstlist           = 20
+pbc               = xyz
+coulombtype       = PME
+rcoulomb          = 1.0
+vdwtype           = Cut-off
+vdw-modifier      = Potential-shift
+rvdw              = 1.0
+DispCorr          = EnerPres
+
+tcoupl            = V-rescale
+tc-grps           = Solute Solvent
+tau-t             = 0.1 0.1
+ref-t             = 310 310
+
+pcoupl            = Parrinello-Rahman
+pcoupltype        = isotropic
+tau-p             = 2.0
+ref-p             = 1.0
+compressibility   = 4.5e-5
+refcoord-scaling  = com

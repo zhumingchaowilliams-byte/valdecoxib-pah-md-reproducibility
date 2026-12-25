@@ -1,0 +1,3 @@
+scTenifoldKnk: 2.0.0 
+scTenifoldNet: 1.4.3 
+R: R version 4.4.3 (2025-02-28) 

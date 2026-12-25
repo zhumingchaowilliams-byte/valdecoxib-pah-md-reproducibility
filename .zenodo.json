@@ -1,0 +1,29 @@
+{
+  "title": "Reproducibility Code and Parameters: Target-availability boundaries of plateau-water valdecoxib in hypoxic pulmonary vascular remodeling",
+  "upload_type": "software",
+  "license": "MIT",
+  "version": "1.0.0",
+  "publication_date": "2026-12-25",
+  "creators": [
+    {
+      "name": "Xu, Jue",
+      "affiliation": "College of Food Science and Engineering, Northwest A&F University, Yangling 712100, Shaanxi, China"
+    },
+    {
+      "name": "Zhu, Mingchao",
+      "affiliation": "School of Engineering, Xizang Minzu University; Key Laboratory of Water Quality Safety and Water Environment Health of Xizang Autonomous Region; Key Laboratory of Water Pollution Control and Ecological Restoration of Xizang, National Ethnic Affairs Commission, Xianyang 712082, Shaanxi, China"
+    }
+  ],
+  "description": "Sanitized analysis scripts (R, Python, shell), GROMACS 2026.3 parameter files (.mdp), bonded-Zn2+ topology builders, gmx_MMPBSA input files, scTenifoldKnk virtual knockout pipeline, and PyMOL 3.1.0 / R plotting scripts accompanying the Computational Toxicology manuscript on plateau-water valdecoxib in hypoxic pulmonary vascular remodeling.",
+  "keywords": [
+    "valdecoxib",
+    "carbonic anhydrase",
+    "pulmonary arterial hypertension",
+    "Tibetan Plateau",
+    "network toxicology",
+    "single-cell virtual knockout",
+    "scTenifoldKnk",
+    "molecular dynamics",
+    "MM-PBSA"
+  ]
+}

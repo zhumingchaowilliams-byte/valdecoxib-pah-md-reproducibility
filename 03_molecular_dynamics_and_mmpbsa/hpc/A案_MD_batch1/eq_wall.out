@@ -1,0 +1,103 @@
+===== nvt =====
+                :-) GROMACS - gmx mdrun, 2026.3-conda_forge (-:
+
+Executable:   /home/user/miniconda3/envs/ntmd/bin.AVX2_256/gmx
+Data prefix:  /home/user/miniconda3/envs/ntmd
+Working dir:  /home/user/ntmd_runs/A案_MD_batch1/eto_ca12_wall
+Command line:
+  gmx mdrun -s nvt.tpr -deffnm nvt -ntmpi 4 -ntomp 7 -pin off
+
+
+Back Off! I just backed up nvt.log to ./#nvt.log.1#
+Compiled SIMD is AVX2_256, but CPU also supports AVX_512 (see log).
+The current CPU can measure timings more accurately than the code in
+gmx mdrun was configured to use. This might affect your simulation
+speed as accurate timings are needed for load-balancing.
+Please consider rebuilding gmx mdrun with the GMX_USE_RDTSCP=ON CMake option.
+Reading file nvt.tpr, VERSION 2026.3-conda_forge (single precision)
+Changing nstlist from 20 to 50, rlist from 1.027 to 1.106
+
+
+Update groups can not be used for this system because atoms that are (in)directly constrained together are interdispersed with other atoms
+
+Using 4 MPI threads
+Using 7 OpenMP threads per tMPI thread
+
+
+Back Off! I just backed up nvt.xtc to ./#nvt.xtc.1#
+
+Back Off! I just backed up nvt.edr to ./#nvt.edr.1#
+starting mdrun 'Protein in water'
+50000 steps,    100.0 ps.
+
+Writing final coordinates.
+
+
+Dynamic load balancing report:
+ DLB was turned on during the run due to measured imbalance.
+ Average load imbalance: 6.1%.
+ The balanceable part of the MD step is 41%, load imbalance is computed from this.
+ Part of the total run time spent waiting due to load imbalance: 2.5%.
+ Steps where the load balancing was limited by -rdd, -rcon and/or -dds: X 0 %
+
+
+               Core t (s)   Wall t (s)        (%)
+       Time:    30033.847     1072.638     2800.0
+                 (ns/day)    (hour/ns)    (ms/step)  (Matom*steps/s) 
+Performance:        8.055        2.979       21.452            1.858 
+
+GROMACS reminds you: "Molecular biology is essentially the practice of biochemistry without a license." (Edwin Chargaff)
+
+nvt exit=0
+===== grompp npt =====
+Using a fourier grid of 72x72x72, spacing 0.115 0.115 0.115
+
+Estimate for the relative computational load of the PME mesh part: 0.27
+
+This run will generate roughly 5 Mb of data
+===== npt =====
+                :-) GROMACS - gmx mdrun, 2026.3-conda_forge (-:
+
+Executable:   /home/user/miniconda3/envs/ntmd/bin.AVX2_256/gmx
+Data prefix:  /home/user/miniconda3/envs/ntmd
+Working dir:  /home/user/ntmd_runs/A案_MD_batch1/eto_ca12_wall
+Command line:
+  gmx mdrun -s npt.tpr -deffnm npt -ntmpi 4 -ntomp 7 -pin off
+
+Compiled SIMD is AVX2_256, but CPU also supports AVX_512 (see log).
+The current CPU can measure timings more accurately than the code in
+gmx mdrun was configured to use. This might affect your simulation
+speed as accurate timings are needed for load-balancing.
+Please consider rebuilding gmx mdrun with the GMX_USE_RDTSCP=ON CMake option.
+Reading file npt.tpr, VERSION 2026.3-conda_forge (single precision)
+Changing nstlist from 20 to 50, rlist from 1.027 to 1.106
+
+
+Update groups can not be used for this system because atoms that are (in)directly constrained together are interdispersed with other atoms
+
+Using 4 MPI threads
+Using 7 OpenMP threads per tMPI thread
+
+starting mdrun 'Protein in water'
+50000 steps,    100.0 ps.
+
+Writing final coordinates.
+
+
+Dynamic load balancing report:
+ DLB was turned on during the run due to measured imbalance.
+ Average load imbalance: 6.1%.
+ The balanceable part of the MD step is 41%, load imbalance is computed from this.
+ Part of the total run time spent waiting due to load imbalance: 2.5%.
+ Steps where the load balancing was limited by -rdd, -rcon and/or -dds: X 0 %
+
+
+               Core t (s)   Wall t (s)        (%)
+       Time:    30117.075     1075.610     2800.0
+                 (ns/day)    (hour/ns)    (ms/step)  (Matom*steps/s) 
+Performance:        8.033        2.988       21.512            1.853 
+
+GROMACS reminds you: "Move about like a Scientist, lay down, get kissed" (Red Hot Chili Peppars)
+
+npt exit=0
+壁体系平衡完成
